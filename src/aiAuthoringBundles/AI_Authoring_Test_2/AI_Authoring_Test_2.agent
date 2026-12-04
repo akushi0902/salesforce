@@ -8,7 +8,7 @@ system:
 config:
     developer_name: "AI_Authoring_Test"
     agent_label: "AI Authoring Test"
-    description: "Test agent for AiAuthoringBundle metadata 2"
+    description: "Test agent for AiAuthoringBundle metadata 2 Trying to check the modification action"
 
 access:
     default_agent_user: "ai_authoring_test@00dns00000sgowv708089076.ext"
